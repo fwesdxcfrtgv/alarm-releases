@@ -1,6 +1,17 @@
 {
     "releases":  [
                      {
+                         "version":  "1.0.9",
+                         "build":  10,
+                         "date":  "2026-12-11",
+                         "apk":  "https://github.com/fwesdxcfrtgv/alarm-releases/releases/download/v1.0.9/Alarm-v1.0.9.apk",
+                         "sha256":  "cffbcb0920d900c2d3ad84c5cb835e3d5c2afc96d38d555b024d23e17c0b0bc9",
+                         "size":  54580628,
+                         "notes":  [
+                                       "Lock-screen notification now shows only the time left: the alarm countdown, a blank line, then any running timers. The alarm\u0027s day-and-time line, which looked like a notification timestamp, is gone."
+                                   ]
+                     },
+                     {
                          "version":  "1.0.8",
                          "build":  9,
                          "date":  "2026-12-11",
