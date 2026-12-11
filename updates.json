@@ -1,1 +1,17 @@
-﻿{ "releases": [] }
+{
+    "releases":  [
+                     {
+                         "version":  "1.0.8",
+                         "build":  9,
+                         "date":  "2026-12-11",
+                         "apk":  "https://github.com/fwesdxcfrtgv/alarm-releases/releases/download/v1.0.8/Alarm-v1.0.8.apk",
+                         "sha256":  "5275bb4befbf5027ef0adf806280c6763ae800a59288f006230b7441d1214fc8",
+                         "size":  54580628,
+                         "notes":  [
+                                       "New: Settings shows the app version, with a \u0027Check for updates\u0027 button. Updates now install straight from the app.",
+                                       "New: when you open the app, it checks for updates at most once an hour and lets you know if one is ready.",
+                                       "New: running timers now show on the lock-screen notification (\u00274:59 left on Eggs Timer\u0027), counting down every second. With an alarm also set, both are shown, separated by a blank line."
+                                   ]
+                     }
+                 ]
+}
